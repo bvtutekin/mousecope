@@ -1,0 +1,15 @@
+C:\Users\BV\Desktop\zoom\bin\Release\net6.0-windows\win-x64\Mousecope.exe
+C:\Users\BV\Desktop\zoom\bin\Release\net6.0-windows\win-x64\Mousecope.deps.json
+C:\Users\BV\Desktop\zoom\bin\Release\net6.0-windows\win-x64\Mousecope.runtimeconfig.json
+C:\Users\BV\Desktop\zoom\bin\Release\net6.0-windows\win-x64\Mousecope.dll
+C:\Users\BV\Desktop\zoom\bin\Release\net6.0-windows\win-x64\Mousecope.pdb
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.csproj.AssemblyReference.cache
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.AssemblyInfoInputs.cache
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.AssemblyInfo.cs
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.csproj.CoreCompileInputs.cache
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.dll
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\refint\Mousecope.dll
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.pdb
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\Mousecope.genruntimeconfig.cache
+C:\Users\BV\Desktop\zoom\obj\Release\net6.0-windows\win-x64\ref\Mousecope.dll
